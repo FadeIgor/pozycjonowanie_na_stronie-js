@@ -1,0 +1,44 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.container {
+  /* Kontener - ma być punktem odniesienia dla kart */
+  /* position: ... ? */
+  position: relative;
+  height: 350px;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+.card {
+  /* Karta - ma być pozycjonowana absolutnie względem kontenera */
+  /* position: ... ? */
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  color: white;
+  font-size: 24px;
+  border: 2px solid white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: z-index 0.2s;
+}
+
+#card1 {
+  background-color: #f44336;
+  /* Ustaw pozycję top/left */
+}
+#card2 {
+  background-color: #2196f3;
+  /* Ustaw pozycję top/left */
+  top: 20px;
+  left: 20px;
+}
+#card3 {
+  background-color: #4caf50;
+  /* Ustaw pozycję top/left */
+  top: 60px;
+  left: 60px;
+}
